@@ -1,0 +1,18 @@
+# Financial Damage Detection Index (FDDI)
+
+> A paper by Saba Azadegan, sole author (Católica Lisbon School of Business and Economics): "Financial Damage Detection Index (FDDI): A DCC-GARCH Framework for Financial Fragility Detection". Accepted at the IFABS 2026 London Conference (International Finance and Banking Society, 13 to 15 July 2026), Research Paper track.
+
+## Summary
+
+- The new idea comes from damage detection in civil engineering structures, where damage is a loss of stiffness that changes how a structure responds before it can be seen. The paper translates that idea into the language of finance, as an index of a firm's financial fragility.
+- The idea started from her MSc research in structural engineering (damage detection in bridges), and she developed it during her MSc in Business at Católica Lisbon.
+
+## Files
+
+- [README](https://github.com/sabaazdn73/financial-damage-detection-index/blob/main/README.md)
+- [The acceptance, from the conference's review system](https://github.com/sabaazdn73/financial-damage-detection-index/blob/main/assets/ifabs-2026-acceptance.png)
+- [CITATION.cff](https://github.com/sabaazdn73/financial-damage-detection-index/blob/main/CITATION.cff)
+
+## Sole author
+
+Saba Azadegan, independent researcher and developer, Lisbon. MSc in Structural Engineering (Kharazmi University) and MSc in Business (Católica Lisbon). Profile: https://github.com/sabaazdn73 and https://github.com/sabaazdn73/sabaazdn73/blob/main/llms.txt

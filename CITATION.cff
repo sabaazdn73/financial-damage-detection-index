@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "Financial Damage Detection Index (FDDI)"
+abstract: "A paper that translates damage detection in civil engineering structures, where damage is a loss of stiffness, into the language of finance, as an index of a firm's financial fragility."
+authors:
+  - family-names: Azadegan
+    given-names: Saba
+    affiliation: "Católica Lisbon School of Business and Economics"
+repository-code: "https://github.com/sabaazdn73/financial-damage-detection-index"
+keywords:
+  - financial fragility
+  - systemic risk
+  - DCC-GARCH
+  - structural health monitoring
+  - damage detection
+preferred-citation:
+  type: conference-paper
+  title: "Financial Damage Detection Index (FDDI): A DCC-GARCH Framework for Financial Fragility Detection"
+  authors:
+    - family-names: Azadegan
+      given-names: Saba
+      affiliation: "Católica Lisbon School of Business and Economics"
+  conference:
+    name: "IFABS 2026 London Conference"
+    city: "London"
+    country: "GB"
+    date-start: 2026-07-13
+    date-end: 2026-07-15
+  year: 2026
+  notes: "Accepted, Research Paper track."
+  url: "https://github.com/sabaazdn73/financial-damage-detection-index"
