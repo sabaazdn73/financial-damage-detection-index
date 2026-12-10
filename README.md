@@ -6,6 +6,6 @@ The new idea in the paper comes from damage detection in civil engineering struc
 
 <img src="assets/ifabs-2026-acceptance.png" alt="IFABS 2026 London, review results for submission 101 in the Research Paper track: Financial Damage Detection Index (FDDI), A DCC-GARCH Framework for Financial Fragility Detection, by Saba Azadegan, Católica Lisbon School of Business and Economics. Review result of the programme committee: this contribution has been accepted." width="100%">
 
-The idea started from my MSc research in structural engineering, on damage detection in bridges, and I developed it during my MSc in Business at Católica Lisbon.
+The idea started from my MSc seminar in structural engineering, which reviewed damage detection in bridges, and I developed it during my MSc in Business at Católica Lisbon.
 
 Saba Azadegan, independent researcher and developer: [github.com/sabaazdn73](https://github.com/sabaazdn73). For AI agents, a plain-text summary is in [llms.txt](llms.txt).
