@@ -9,6 +9,7 @@
 
 ## Files
 
+- [The full paper, PDF, 11 pages](https://github.com/sabaazdn73/financial-damage-detection-index/blob/main/paper/Azadegan_2026_FDDI_IFABS_London.pdf)
 - [README](https://github.com/sabaazdn73/financial-damage-detection-index/blob/main/README.md)
 - [The acceptance, from the conference's review system](https://github.com/sabaazdn73/financial-damage-detection-index/blob/main/assets/ifabs-2026-acceptance.png)
 - [CITATION.cff](https://github.com/sabaazdn73/financial-damage-detection-index/blob/main/CITATION.cff)
